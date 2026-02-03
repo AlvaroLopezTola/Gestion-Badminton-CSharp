@@ -1,0 +1,232 @@
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\Badminton.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\Badminton.csproj.GenerateResource.cache
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\Badminton.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\Badminton.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\Badminton.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\Badminton.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\Badminton.exe
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\Badminton.deps.json
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\Badminton.runtimeconfig.json
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\Badminton.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\Badminton.pdb
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\Badminton.csproj.Up2Date
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\Badminton.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\refint\Badminton.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\Badminton.pdb
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\Badminton.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\ref\Badminton.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\Badminton.Presentación.Form1.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\ProyectoBBDD25.Presentación.FormJugadora.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\ProyectoBBDD25.Presentación.FormPais.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Lab\Badminton\obj\Debug\net8.0-windows\ProyectoBBDD25.Presentación.FormTorneos.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\Badminton.exe
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\Badminton.deps.json
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\Badminton.runtimeconfig.json
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\Badminton.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\Badminton.pdb
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\Badminton.csproj.AssemblyReference.cache
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\Badminton.Presentación.Form1.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\ProyectoBBDD25.Presentación.FormJugadora.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\ProyectoBBDD25.Presentación.FormPais.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\ProyectoBBDD25.Presentación.FormTorneos.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\Badminton.csproj.GenerateResource.cache
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\Badminton.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\Badminton.AssemblyInfoInputs.cache
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\Badminton.AssemblyInfo.cs
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\Badminton.csproj.CoreCompileInputs.cache
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\Badminton.csproj.Up2Date
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\Badminton.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\refint\Badminton.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\Badminton.pdb
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\Badminton.genruntimeconfig.cache
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton\Badminton\obj\Debug\net8.0-windows\ref\Badminton.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\Badminton.exe
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\Badminton.deps.json
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\Badminton.runtimeconfig.json
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\Badminton.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\Badminton.pdb
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.AssemblyReference.cache
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormJugadora.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormPais.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormTorneos.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.GenerateResource.cache
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.AssemblyInfoInputs.cache
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.AssemblyInfo.cs
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.CoreCompileInputs.cache
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.Up2Date
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\refint\Badminton.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.pdb
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.genruntimeconfig.cache
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\ref\Badminton.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormPrincipal.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormTemporadas.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormGenerarTemporada.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\Badminton.exe
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\Badminton.deps.json
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\Badminton.runtimeconfig.json
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\Badminton.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\Badminton.pdb
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormGenerarTemporada.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormJugadora.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormPais.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormPrincipal.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormTemporadas.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormTorneos.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.GenerateResource.cache
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.Up2Date
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\refint\Badminton.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.pdb
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\Badminton1\Badminton1\obj\Debug\net8.0-windows\ref\Badminton.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\Badminton.exe
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\Badminton.deps.json
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\Badminton.runtimeconfig.json
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\Badminton.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\Badminton.pdb
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.AssemblyReference.cache
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormGenerarTemporada.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormJugadora.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormPais.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormPrincipal.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormTemporadas.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormTorneos.resources
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.GenerateResource.cache
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.AssemblyInfoInputs.cache
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.AssemblyInfo.cs
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.CoreCompileInputs.cache
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.Up2Date
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\refint\Badminton.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.pdb
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.genruntimeconfig.cache
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\ref\Badminton.dll
+C:\Users\05712503\Desktop\universidad\curso 24-25\cuatri 2\basededatos\Pruebas\Badminton1\Badminton1\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormInformes.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\Badminton.exe
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\Badminton.deps.json
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\Badminton.runtimeconfig.json
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\Badminton.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\Badminton.pdb
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\Google.Protobuf.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\MySql.Data.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\ZstdSharp.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormGenerarTemporada.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormInformes.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormJugadora.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormPais.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormPrincipal.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormTemporadas.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.Presentación.FormTorneos.resources
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.GenerateResource.cache
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.csproj.Up2Date
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\refint\Badminton.dll
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.pdb
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\Badminton.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\Universidad\3 curso\Segundo Cuateimestre\Base de Datos\BadmintonFinal\Badminton1\obj\Debug\net8.0-windows\ref\Badminton.dll
